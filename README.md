@@ -2,20 +2,16 @@
 <div align="center">
 
 # 🧺 LAUNDRY DF 2
-### SISTEM KASIR & PENCATATAN TRANSAKSI NOTA
+### Sistem Kasir dan Pencatatan Transaksi Nota
 
-<p>
-  <strong>Aplikasi Desktop Pengelolaan Transaksi dan Katalog UMKM Laundry</strong>
-</p>
+Aplikasi desktop berbasis Python untuk membantu pengelolaan transaksi, pelanggan, layanan, dan laporan pada usaha Laundry DF 2.
 
-<img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/GUI-Tkinter-FF69B4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/Paradigm-OOP-orange?style=for-the-badge" />
+<br>
 
-**Ujian Akhir Semester – Pemrograman Berorientasi Objek**
-
-STITEK Bontang | Teknik Informatika
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/GUI-Tkinter-orange?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![OOP](https://img.shields.io/badge/Programming-OOP-success?style=for-the-badge)
 
 </div>
 
@@ -23,196 +19,161 @@ STITEK Bontang | Teknik Informatika
 
 ## 📌 Tentang Proyek
 
-**Laundry DF 2** merupakan aplikasi desktop yang dikembangkan untuk membantu pengelolaan transaksi dan operasional usaha laundry. Aplikasi ini dirancang sebagai sistem kasir dan pencatatan nota yang mengintegrasikan pengelolaan data pelanggan, katalog layanan, transaksi, serta laporan.
+**Laundry DF 2** merupakan aplikasi desktop yang dikembangkan menggunakan bahasa pemrograman Python dengan antarmuka grafis Tkinter dan database SQLite.
 
-Aplikasi dibangun menggunakan bahasa pemrograman Python dengan antarmuka grafis Tkinter dan penyimpanan data menggunakan SQLite.
+Aplikasi ini dirancang untuk membantu proses administrasi usaha laundry, mulai dari pencatatan transaksi nota, pengelolaan data pelanggan, pengelolaan katalog layanan, hingga penyajian laporan.
 
-Pengembangan proyek ini juga menerapkan konsep Object-Oriented Programming (OOP), khususnya empat pilar utama OOP, untuk membangun struktur program yang lebih terorganisir, modular, dan mudah dikembangkan.
+Proyek ini dikembangkan sebagai bagian dari pemenuhan tugas **Ujian Akhir Semester (UAS) mata kuliah Pemrograman Berorientasi Objek (PBO)**.
 
-## 🎯 Tujuan Proyek
+## 🎯 Tujuan Aplikasi
 
-- Membantu proses pencatatan transaksi nota laundry secara digital.
-- Mempermudah pengelolaan data pelanggan dan katalog layanan.
-- Mengotomatisasi perhitungan subtotal berdasarkan kategori layanan.
-- Menyediakan informasi pendapatan dan laporan transaksi.
-- Menerapkan konsep OOP dalam pengembangan aplikasi desktop.
-- Mengurangi ketergantungan pada pencatatan transaksi secara manual.
+- Mempermudah proses pencatatan transaksi laundry.
+- Mengelola data pelanggan dan katalog layanan.
+- Membantu perhitungan biaya transaksi.
+- Menyediakan informasi ringkasan pendapatan.
+- Menerapkan konsep Object-Oriented Programming (OOP) dalam pengembangan aplikasi desktop.
+
+## 🖥️ Preview Aplikasi
+
+Berikut merupakan tampilan antarmuka aplikasi Laundry DF 2.
+
+### 1. Login
+
+Halaman login digunakan sebagai akses masuk kasir ke dalam aplikasi.
+
+<p align="center">
+  <img src="SSan_app/login.png" width="85%" alt="Halaman Login Laundry DF 2">
+</p>
+
+### 2. Dashboard
+
+Dashboard menyajikan ringkasan informasi aplikasi, seperti jumlah nota, pendapatan, pelanggan, layanan, grafik pendapatan mingguan, dan layanan terpopuler.
+
+<p align="center">
+  <img src="SSan_app/dashboard.png" width="100%" alt="Dashboard Laundry DF 2">
+</p>
+
+### 3. Transaksi Nota
+
+Halaman transaksi digunakan untuk mencatat transaksi laundry, memilih pelanggan dan layanan, memasukkan jumlah, serta melihat estimasi subtotal.
+
+<p align="center">
+  <img src="SSan_app/transaksi_nota.png" width="100%" alt="Halaman Transaksi Nota">
+</p>
+
+### 4. Data Pelanggan
+
+Halaman ini digunakan untuk mengelola informasi pelanggan, termasuk menambah, mengubah, dan menghapus data.
+
+<p align="center">
+  <img src="SSan_app/data_pelanggan.png" width="100%" alt="Halaman Data Pelanggan">
+</p>
+
+### 5. Katalog Layanan
+
+Halaman katalog layanan digunakan untuk mengelola informasi layanan laundry, harga, dan satuan layanan.
+
+<p align="center">
+  <img src="SSan_app/katalog_layanan.png" width="100%" alt="Katalog Layanan">
+</p>
+
+### 6. Laporan
+
+Halaman laporan menyajikan informasi total pembayaran pelanggan melalui SQL View serta nota dengan nilai di atas rata-rata menggunakan Subquery.
+
+<p align="center">
+  <img src="SSan_app/laporan.png" width="100%" alt="Halaman Laporan">
+</p>
+
+---
+
+## ✨ Fitur Aplikasi
+
+| Fitur | Deskripsi |
+|---|---|
+| Login Kasir | Autentikasi untuk masuk ke aplikasi. |
+| Dashboard | Menampilkan ringkasan transaksi dan pendapatan. |
+| Transaksi Nota | Mengelola pencatatan transaksi laundry. |
+| Data Pelanggan | Menambah, mengubah, menghapus, dan melihat data pelanggan. |
+| Katalog Layanan | Mengelola informasi layanan dan harga. |
+| Estimasi Subtotal | Menghitung estimasi biaya berdasarkan layanan dan jumlah. |
+| Laporan SQL View | Menampilkan total pembayaran setiap pelanggan. |
+| Laporan Subquery | Menampilkan nota dengan nilai di atas rata-rata. |
+
+## 🧮 Aturan Perhitungan Transaksi
+
+Aplikasi menerapkan aturan perhitungan berdasarkan kategori layanan.
+
+| Kategori | Ketentuan |
+|---|---|
+| Kiloan | Jumlah kurang dari 10 kg menggunakan tarif normal. |
+| Kiloan | Jumlah minimal 10 kg mendapatkan diskon 10%. |
+| Satuan | Jumlah kurang dari 3 item menggunakan tarif normal. |
+| Satuan | Jumlah minimal 3 item mendapatkan tambahan biaya packing Rp2.000. |
 
 ## 🛠️ Teknologi yang Digunakan
 
 | Teknologi | Kegunaan |
 |---|---|
-| Python | Bahasa pemrograman utama |
-| Tkinter | Pembuatan antarmuka aplikasi desktop |
-| SQLite | Penyimpanan dan pengelolaan database |
-| SQL | Pengolahan dan pengambilan data |
-| Python ABC | Penerapan abstract class dan abstract method |
+| Python | Bahasa pemrograman utama. |
+| Tkinter | Membuat antarmuka aplikasi desktop. |
+| SQLite | Menyimpan dan mengelola data aplikasi. |
+| sqlite3 | Menghubungkan Python dengan database SQLite. |
+| SQL | Mengelola dan mengolah data database. |
 
-Aplikasi memanfaatkan modul bawaan Python, sehingga tidak memerlukan instalasi server database atau driver database tambahan untuk menjalankannya.
+## 🧩 Penerapan Konsep Object-Oriented Programming
 
-## ✨ Fitur Aplikasi
+Proyek ini menerapkan empat konsep utama OOP:
 
-Aplikasi memiliki lima bagian utama yang dapat diakses melalui antarmuka multi-tab.
+### 1. Encapsulation
 
-### 1. 🔐 Login Kasir
+Menggunakan atribut private dengan tanda `__`, serta property getter dan setter untuk mengatur akses dan validasi data.
 
-- Menyediakan halaman login sebelum pengguna masuk ke aplikasi.
-- Memvalidasi username dan password.
-- Menampilkan identitas serta peran pengguna yang sedang masuk.
-- Menyediakan fitur logout untuk mengakhiri sesi.
+### 2. Inheritance
 
-### 2. 📊 Dashboard
+Menggunakan pewarisan class `ItemLayanan` kepada class `LayananKiloan` dan `LayananSatuan`.
 
-- Menampilkan ringkasan jumlah nota.
-- Menampilkan total pendapatan.
-- Menampilkan jumlah pelanggan dan layanan.
-- Menyajikan grafik pendapatan mingguan.
-- Menampilkan informasi layanan terpopuler.
-- Memperbarui ringkasan berdasarkan data transaksi.
+### 3. Polymorphism
 
-### 3. 🧾 Transaksi Nota
+Menerapkan method `hitung_subtotal()` dan `get_kategori()` dengan implementasi yang berbeda pada setiap class turunan.
 
-- Menambahkan transaksi nota baru.
-- Menampilkan daftar transaksi.
-- Mengubah data transaksi.
-- Menghapus transaksi.
-- Melakukan pencarian transaksi.
-- Memilih pelanggan dan layanan melalui pilihan data.
-- Menghitung subtotal secara otomatis berdasarkan kategori layanan.
-- Menampilkan preview perhitungan sebelum transaksi disimpan.
+### 4. Abstraction
 
-### 4. 👥 Data Pelanggan
+Menggunakan Abstract Base Class (ABC) pada `ItemLayanan` dengan method abstrak yang harus diimplementasikan oleh class turunannya.
 
-- Menambahkan data pelanggan.
-- Menampilkan daftar pelanggan.
-- Mengubah informasi pelanggan.
-- Menghapus data pelanggan.
-- Memilih data pelanggan dari tabel.
+Selain empat konsep utama tersebut, aplikasi juga menerapkan custom exception, magic method seperti `__str__` dan `__repr__`, serta factory helper untuk membantu pembuatan objek transaksi.
 
-### 5. 🧺 Katalog Layanan
+## 🗄️ Database
 
-- Menambahkan jenis layanan laundry.
-- Menampilkan daftar layanan.
-- Mengubah nama layanan, harga, dan satuan.
-- Menghapus layanan.
-- Mengelola kategori layanan kiloan maupun satuan.
+Aplikasi menggunakan SQLite sebagai database utama untuk menyimpan dan mengelola data.
 
-### 6. 📑 Laporan
-
-- Menampilkan ringkasan total pembayaran setiap pelanggan melalui SQL VIEW.
-- Menampilkan transaksi dengan total harga di atas rata-rata menggunakan Subquery.
-- Menyediakan tombol untuk memperbarui tampilan laporan.
-
-## 🧮 Aturan Perhitungan Transaksi
-
-Perhitungan subtotal dilakukan menggunakan konsep Polymorphism pada masing-masing kategori layanan.
-
-| Kategori | Ketentuan | Perhitungan |
-|---|---|---|
-| Kiloan | Jumlah kurang dari 10 kg | Harga normal |
-| Kiloan | Jumlah minimal 10 kg | Diskon 10% |
-| Satuan | Jumlah kurang dari 3 item | Harga normal |
-| Satuan | Jumlah minimal 3 item | Tambahan biaya packing Rp2.000 |
-
-Perhitungan tersebut diterapkan secara otomatis melalui method `hitung_subtotal()` pada masing-masing class layanan.
-
-## 🧠 Penerapan Object-Oriented Programming (OOP)
-
-Proyek ini menerapkan empat pilar utama Object-Oriented Programming.
-
-### 1. Abstraction
-
-Menggunakan abstract class `ItemLayanan` yang diturunkan dari `ABC`.
-
-Class ini memiliki abstract method:
-
-- `hitung_subtotal()`
-- `get_kategori()`
-
-Method tersebut wajib diimplementasikan oleh setiap subclass.
-
-### 2. Encapsulation
-
-Menggunakan atribut private dengan awalan double underscore (`__`) serta property getter dan setter.
-
-Setiap perubahan nilai melalui setter akan melewati proses validasi agar data yang digunakan sesuai ketentuan.
-
-### 3. Inheritance
-
-Menggunakan pewarisan class dari `ItemLayanan` ke dua subclass:
-
-- `LayananKiloan`
-- `LayananSatuan`
-
-Kedua subclass menggunakan `super()` untuk memanggil konstruktor class induk.
-
-### 4. Polymorphism
-
-Menggunakan method overriding pada `hitung_subtotal()` dan `get_kategori()`.
-
-Setiap kategori layanan memiliki perilaku perhitungan yang berbeda sesuai aturan bisnisnya.
-
-### Implementasi Tambahan
-
-Selain empat pilar OOP, aplikasi juga menggunakan:
-
-- **Dunder Method:** `__str__()` dan `__repr__()` untuk representasi objek.
-- **Factory Helper:** `buat_objek_transaksi()` untuk membuat objek sesuai satuan layanan.
-- **Custom Exception:** Menangani kesalahan validasi dan operasi database.
-
-## 🗄️ Struktur Database
-
-Aplikasi menggunakan database SQLite dengan nama:
-
-`db_uas_laundry_df2.db`
-
-Terdapat empat tabel utama:
+Database memiliki empat tabel utama:
 
 | Tabel | Fungsi |
 |---|---|
-| `pelanggan` | Menyimpan data pelanggan |
-| `layanan` | Menyimpan jenis layanan, harga, dan satuan |
-| `nota` | Menyimpan informasi transaksi |
-| `detail_nota` | Menyimpan rincian layanan pada setiap transaksi |
+| `pelanggan` | Menyimpan data pelanggan. |
+| `layanan` | Menyimpan data layanan dan harga. |
+| `nota` | Menyimpan data transaksi nota. |
+| `detail_nota` | Menyimpan rincian layanan dalam setiap nota. |
 
-### Relasi Antar Tabel
+Selain tabel, terdapat SQL View bernama `v_total_bayar_pelanggan` untuk menampilkan ringkasan total pembayaran setiap pelanggan.
 
-- `pelanggan` berelasi One-to-Many dengan `nota`.
-- `nota` berelasi One-to-Many dengan `detail_nota`.
-- `layanan` berelasi One-to-Many dengan `detail_nota`.
+Repository juga menyediakan file `db_uas_laundry_df2.sql` sebagai file SQL pendukung database.
 
-Tabel `detail_nota` berfungsi sebagai penghubung antara transaksi nota dan layanan yang digunakan.
-
-### Database View
-
-Aplikasi menggunakan VIEW bernama:
-
-`v_total_bayar_pelanggan`
-
-VIEW tersebut menyajikan informasi jumlah nota dan total pembayaran setiap pelanggan.
-
-### Integritas Data
-
-Database menerapkan beberapa constraint, yaitu:
-
-- `PRIMARY KEY`
-- `FOREIGN KEY`
-- `UNIQUE`
-- `NOT NULL`
-- `CHECK`
-- `DEFAULT`
-
-Relasi antar tabel juga menggunakan aturan `ON UPDATE CASCADE`, `ON DELETE CASCADE`, dan `ON DELETE RESTRICT` sesuai kebutuhan.
-
-## 🏗️ Struktur Proyek
-
-Berikut gambaran struktur repositori:
+## 📂 Struktur Repository
 
 ```text
 UAS_pbo/
 │
+├── SSan_app/
+│   ├── login.png
+│   ├── dashboard.png
+│   ├── transaksi_nota.png
+│   ├── data_pelanggan.png
+│   ├── katalog_layanan.png
+│   └── laporan.png
+│
 ├── assets/
-│   └── File ilustrasi dan gambar aplikasi
 │
 ├── kode/
 │   ├── main.py
@@ -225,91 +186,61 @@ UAS_pbo/
 └── README.md
 ```
 
-### Keterangan File
-
-| File | Fungsi |
-|---|---|
-| `main.py` | Mengatur antarmuka GUI, login, dashboard, dan interaksi pengguna |
-| `database.py` | Mengelola koneksi, inisialisasi database, serta operasi CRUD SQLite |
-| `models.py` | Mendefinisikan class layanan dan logika perhitungan berbasis OOP |
-| `exceptions.py` | Mendefinisikan custom exception untuk validasi dan operasi database |
-| `db_uas_laundry_df2.db` | File database SQLite |
-| `db_uas_laundry_df2.sql` | File implementasi database menggunakan SQL |
-
 ## 🚀 Cara Menjalankan Aplikasi
 
-### Persyaratan
+### 1. Persyaratan
 
 Pastikan perangkat telah memiliki:
 
 - Python versi 3.10 atau lebih baru.
-- Tkinter yang tersedia pada instalasi Python.
-- Sistem operasi desktop yang mendukung Tkinter.
+- Tkinter.
+- SQLite melalui modul `sqlite3` bawaan Python.
 
-SQLite menggunakan modul bawaan `sqlite3`, sehingga tidak memerlukan instalasi server database tambahan.
+### 2. Clone Repository
 
-### 1. Clone Repository
-
-Buka terminal, kemudian jalankan:
+Buka terminal atau CMD, kemudian jalankan:
 
 ```bash
 git clone https://github.com/divabakti06-dev/UAS_pbo.git
 ```
 
-### 2. Masuk ke Folder Proyek
+### 3. Masuk ke Folder Proyek
 
 ```bash
 cd UAS_pbo
 ```
 
-### 3. Masuk ke Folder Kode
-
-```bash
-cd kode
-```
-
 ### 4. Jalankan Aplikasi
 
 ```bash
+cd kode
 python main.py
 ```
 
-Setelah program dijalankan, aplikasi akan melakukan inisialisasi database SQLite dan menampilkan halaman login kasir.
+Aplikasi akan dijalankan melalui antarmuka desktop Tkinter.
 
-## 💾 Pengelolaan Database
+## 👩‍💻 Pengembang
 
-Database aplikasi menggunakan SQLite dan dikelola langsung melalui file `database.py`.
+<div align="center">
 
-Pada saat pertama kali dijalankan, aplikasi akan:
+### Nadivatul Latifah
 
-1. Membuat database SQLite apabila belum tersedia.
-2. Membuat empat tabel utama beserta constraint.
-3. Membuat VIEW `v_total_bayar_pelanggan`.
-4. Memasukkan data awal apabila database baru dibuat.
+Mahasiswa Teknik Informatika  
+STITEK Bontang
 
-File `db_uas_laundry_df2.sql` yang tersedia di repositori merupakan implementasi database dalam bentuk skrip SQL. Aplikasi desktop sendiri menggunakan SQLite melalui modul `sqlite3`.
+[![GitHub](https://img.shields.io/badge/GitHub-divabakti06--dev-181717?style=for-the-badge&logo=github)](https://github.com/divabakti06-dev)
 
-## 👩‍💻 Identitas Pengembang
-
-| Keterangan | Informasi |
-|---|---|
-| Nama | Nadivatul Latifah |
-| NIM | 202512014 |
-| Program Studi | Teknik Informatika |
-| Perguruan Tinggi | STITEK Bontang |
-| Mata Kuliah | Pemrograman Berorientasi Objek |
-| Jenis Proyek | Ujian Akhir Semester (UAS) |
+</div>
 
 ---
 
 <div align="center">
 
-### LAUNDRY DF 2
+**LAUNDRY DF 2**
 
-**Sistem Kasir & Pencatatan Transaksi Nota**
+*Sistem Kasir dan Pencatatan Transaksi Nota*
 
-*Developed using Python, Tkinter, SQLite, and Object-Oriented Programming.*
-
-© 2026 Nadivatul Latifah
+Dikembangkan sebagai proyek Ujian Akhir Semester  
+Mata Kuliah Pemrograman Berorientasi Objek.
 
 </div>
